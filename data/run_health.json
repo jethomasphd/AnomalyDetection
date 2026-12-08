@@ -1,5 +1,5 @@
 {
-  "run_date": "2026-12-05",
+  "run_date": "2026-12-08",
   "status": "ok",
   "coverage_pct": 100.0,
   "tickers_requested": 130,
@@ -74,8 +74,8 @@
       "last_affected_date": "2026-11-05"
     }
   },
-  "latest_bar_date": "2026-12-04",
+  "latest_bar_date": "2026-12-07",
   "new_bars_scored": 130,
-  "duration_seconds": 323.0,
+  "duration_seconds": 279.7,
   "model_version": "2.0.0"
 }
