@@ -1,68 +1,68 @@
 {
-  "generated_at": "2026-12-08T07:25:17.512444Z",
+  "generated_at": "2026-12-09T06:20:43.637179Z",
   "run": {
-    "run_date": "2026-12-08",
+    "run_date": "2026-12-09",
     "new_bars_scored": 130,
-    "latest_bar_date": "2026-12-07",
+    "latest_bar_date": "2026-12-08",
     "tickers_scored": 130,
-    "new_signals": 1
+    "new_signals": 3
   },
   "total_signals": 200,
-  "new_signals": 1,
+  "new_signals": 3,
   "ticker_status": {
     "AAPL": {
-      "last_close": 349.46,
-      "last_date": "2026-12-07",
+      "last_close": 354.05,
+      "last_date": "2026-12-08",
       "stale_feed": false
     },
     "ABBV": {
-      "last_close": 289.37,
-      "last_date": "2026-12-07",
+      "last_close": 290.91,
+      "last_date": "2026-12-08",
       "stale_feed": false
     },
     "ABT": {
-      "last_close": 106.47,
-      "last_date": "2026-12-07",
+      "last_close": 107.67,
+      "last_date": "2026-12-08",
       "stale_feed": false
     },
     "ADI": {
-      "last_close": 339.26,
-      "last_date": "2026-12-07",
+      "last_close": 338.2,
+      "last_date": "2026-12-08",
       "stale_feed": false
     },
     "ADM": {
-      "last_close": 64.76,
-      "last_date": "2026-12-07",
+      "last_close": 64.34,
+      "last_date": "2026-12-08",
       "stale_feed": false
     },
     "AMAT": {
-      "last_close": 312.06,
-      "last_date": "2026-12-07",
+      "last_close": 316.38,
+      "last_date": "2026-12-08",
       "stale_feed": false
     },
     "AMD": {
-      "last_close": 428.69,
-      "last_date": "2026-12-07",
+      "last_close": 418.96,
+      "last_date": "2026-12-08",
       "stale_feed": false
     },
     "AMGN": {
-      "last_close": 481.26,
-      "last_date": "2026-12-07",
+      "last_close": 481.12,
+      "last_date": "2026-12-08",
       "stale_feed": false
     },
     "AMZN": {
-      "last_close": 255.26,
-      "last_date": "2026-12-07",
+      "last_close": 259.43,
+      "last_date": "2026-12-08",
       "stale_feed": false
     },
     "ANET": {
-      "last_close": 191.2,
-      "last_date": "2026-12-07",
+      "last_close": 193.62,
+      "last_date": "2026-12-08",
       "stale_feed": false
     },
     "APH": {
-      "last_close": 76.15,
-      "last_date": "2026-12-07",
+      "last_close": 76.95,
+      "last_date": "2026-12-08",
       "stale_feed": false,
       "price_basis": {
         "factor": 2.0061,
@@ -72,73 +72,73 @@
       }
     },
     "APP": {
-      "last_close": 389.04,
-      "last_date": "2026-12-07",
+      "last_close": 433.38,
+      "last_date": "2026-12-08",
       "stale_feed": false
     },
     "ARKK": {
-      "last_close": 70.2,
-      "last_date": "2026-12-07",
+      "last_close": 70.98,
+      "last_date": "2026-12-08",
       "stale_feed": false
     },
     "ARM": {
-      "last_close": 153.85,
-      "last_date": "2026-12-07",
+      "last_close": 153.43,
+      "last_date": "2026-12-08",
       "stale_feed": false
     },
     "ASML": {
-      "last_close": 1333.57,
-      "last_date": "2026-12-07",
+      "last_close": 1329.57,
+      "last_date": "2026-12-08",
       "stale_feed": false
     },
     "ASTS": {
-      "last_close": 26.89,
-      "last_date": "2026-12-07",
+      "last_close": 27.18,
+      "last_date": "2026-12-08",
       "stale_feed": false
     },
     "AVGO": {
-      "last_close": 310.22,
-      "last_date": "2026-12-07",
+      "last_close": 312.04,
+      "last_date": "2026-12-08",
       "stale_feed": false
     },
     "AXP": {
-      "last_close": 308.43,
-      "last_date": "2026-12-07",
+      "last_close": 309.88,
+      "last_date": "2026-12-08",
       "stale_feed": false
     },
     "AZN": {
-      "last_close": 189.3,
-      "last_date": "2026-12-07",
+      "last_close": 188.16,
+      "last_date": "2026-12-08",
       "stale_feed": false
     },
     "BABA": {
-      "last_close": 86.44,
-      "last_date": "2026-12-07",
+      "last_close": 86.95,
+      "last_date": "2026-12-08",
       "stale_feed": false
     },
     "BAC": {
       "last_close": 46.54,
-      "last_date": "2026-12-07",
+      "last_date": "2026-12-08",
       "stale_feed": false
     },
     "BG": {
-      "last_close": 89.38,
-      "last_date": "2026-12-07",
+      "last_close": 88.39,
+      "last_date": "2026-12-08",
       "stale_feed": false
     },
     "BIL": {
-      "last_close": 91.45,
-      "last_date": "2026-12-07",
+      "last_close": 91.46,
+      "last_date": "2026-12-08",
       "stale_feed": false
     },
     "BLK": {
-      "last_close": 1134.03,
-      "last_date": "2026-12-07",
+      "last_close": 1135.08,
+      "last_date": "2026-12-08",
       "stale_feed": false
     },
     "BMY": {
-      "last_close": 64.69,
-      "last_date": "2026-12-07",
+      "last_close": 62.08,
+      "last_date": "2026-12-08",
       "stale_feed": false,
       "price_basis": {
         "factor": 1.0218,
@@ -148,43 +148,43 @@
       }
     },
     "BNUEX": {
-      "last_close": 13.78,
-      "last_date": "2026-12-07",
+      "last_close": 13.77,
+      "last_date": "2026-12-08",
       "stale_feed": false
     },
     "BRK-B": {
-      "last_close": 576.28,
-      "last_date": "2026-12-07",
+      "last_close": 577.37,
+      "last_date": "2026-12-08",
       "stale_feed": false
     },
     "BX": {
-      "last_close": 119.55,
-      "last_date": "2026-12-07",
+      "last_close": 120.23,
+      "last_date": "2026-12-08",
       "stale_feed": false
     },
     "C": {
-      "last_close": 115.24,
-      "last_date": "2026-12-07",
+      "last_close": 113.36,
+      "last_date": "2026-12-08",
       "stale_feed": false
     },
     "CAT": {
-      "last_close": 563.69,
-      "last_date": "2026-12-07",
+      "last_close": 563.4,
+      "last_date": "2026-12-08",
       "stale_feed": false
     },
     "CB": {
-      "last_close": 378.46,
-      "last_date": "2026-12-07",
+      "last_close": 378.93,
+      "last_date": "2026-12-08",
       "stale_feed": false
     },
     "COP": {
-      "last_close": 136.01,
-      "last_date": "2026-12-07",
+      "last_close": 136.75,
+      "last_date": "2026-12-08",
       "stale_feed": false
     },
     "COST": {
-      "last_close": 1096.73,
-      "last_date": "2026-12-07",
+      "last_close": 1085.86,
+      "last_date": "2026-12-08",
       "stale_feed": false,
       "price_basis": {
         "factor": 1.0312,
@@ -194,13 +194,13 @@
       }
     },
     "CRM": {
-      "last_close": 180.21,
-      "last_date": "2026-12-07",
+      "last_close": 183.38,
+      "last_date": "2026-12-08",
       "stale_feed": false
     },
     "CRWD": {
-      "last_close": 245.47,
-      "last_date": "2026-12-07",
+      "last_close": 257.23,
+      "last_date": "2026-12-08",
       "stale_feed": false,
       "price_basis": {
         "factor": 4.0,
@@ -210,88 +210,88 @@
       }
     },
     "CSCO": {
-      "last_close": 110.64,
-      "last_date": "2026-12-07",
+      "last_close": 117.01,
+      "last_date": "2026-12-08",
       "stale_feed": false
     },
     "CVX": {
-      "last_close": 212.02,
-      "last_date": "2026-12-07",
+      "last_close": 212.45,
+      "last_date": "2026-12-08",
       "stale_feed": false
     },
     "D": {
-      "last_close": 68.82,
-      "last_date": "2026-12-07",
+      "last_close": 67.79,
+      "last_date": "2026-12-08",
       "stale_feed": false
     },
     "DE": {
-      "last_close": 661.22,
-      "last_date": "2026-12-07",
+      "last_close": 652.69,
+      "last_date": "2026-12-08",
       "stale_feed": false
     },
     "DELL": {
-      "last_close": 334.14,
-      "last_date": "2026-12-07",
+      "last_close": 341.99,
+      "last_date": "2026-12-08",
       "stale_feed": false
     },
     "DHR": {
-      "last_close": 233.3,
-      "last_date": "2026-12-07",
+      "last_close": 235.62,
+      "last_date": "2026-12-08",
       "stale_feed": false
     },
     "DIA": {
-      "last_close": 504.42,
-      "last_date": "2026-12-07",
+      "last_close": 507.52,
+      "last_date": "2026-12-08",
       "stale_feed": false
     },
     "DIS": {
-      "last_close": 132.94,
-      "last_date": "2026-12-07",
+      "last_close": 133.07,
+      "last_date": "2026-12-08",
       "stale_feed": false
     },
     "DVRUX": {
-      "last_close": 18.19,
-      "last_date": "2026-12-07",
+      "last_close": 18.28,
+      "last_date": "2026-12-08",
       "stale_feed": false
     },
     "ETN": {
-      "last_close": 328.21,
-      "last_date": "2026-12-07",
+      "last_close": 329.02,
+      "last_date": "2026-12-08",
       "stale_feed": false
     },
     "GE": {
-      "last_close": 332.61,
-      "last_date": "2026-12-07",
+      "last_close": 334.71,
+      "last_date": "2026-12-08",
       "stale_feed": false
     },
     "GEV": {
-      "last_close": 731.42,
-      "last_date": "2026-12-07",
+      "last_close": 739.55,
+      "last_date": "2026-12-08",
       "stale_feed": false
     },
     "GILD": {
-      "last_close": 173.35,
-      "last_date": "2026-12-07",
+      "last_close": 171.72,
+      "last_date": "2026-12-08",
       "stale_feed": false
     },
     "GOOGL": {
-      "last_close": 287.75,
-      "last_date": "2026-12-07",
+      "last_close": 284.55,
+      "last_date": "2026-12-08",
       "stale_feed": false
     },
     "GS": {
-      "last_close": 801.5,
-      "last_date": "2026-12-07",
+      "last_close": 806.23,
+      "last_date": "2026-12-08",
       "stale_feed": false
     },
     "HD": {
-      "last_close": 352.2,
-      "last_date": "2026-12-07",
+      "last_close": 348.43,
+      "last_date": "2026-12-08",
       "stale_feed": false
     },
     "HON": {
-      "last_close": 230.25,
-      "last_date": "2026-12-07",
+      "last_close": 231.7,
+      "last_date": "2026-12-08",
       "stale_feed": false,
       "price_basis": {
         "factor": 0.9594,
@@ -301,43 +301,43 @@
       }
     },
     "HSBC": {
-      "last_close": 82.13,
-      "last_date": "2026-12-07",
+      "last_close": 81.65,
+      "last_date": "2026-12-08",
       "stale_feed": false
     },
     "IBM": {
-      "last_close": 268.08,
-      "last_date": "2026-12-07",
+      "last_close": 286.19,
+      "last_date": "2026-12-08",
       "stale_feed": false
     },
     "INTC": {
-      "last_close": 55.64,
-      "last_date": "2026-12-07",
+      "last_close": 55.35,
+      "last_date": "2026-12-08",
       "stale_feed": false
     },
     "ISRG": {
-      "last_close": 419.33,
-      "last_date": "2026-12-07",
+      "last_close": 423.17,
+      "last_date": "2026-12-08",
       "stale_feed": false
     },
     "IWM": {
-      "last_close": 271.44,
-      "last_date": "2026-12-07",
+      "last_close": 270.49,
+      "last_date": "2026-12-08",
       "stale_feed": false
     },
     "JNJ": {
-      "last_close": 267.91,
-      "last_date": "2026-12-07",
+      "last_close": 267.84,
+      "last_date": "2026-12-08",
       "stale_feed": false
     },
     "JPM": {
-      "last_close": 314.78,
-      "last_date": "2026-12-07",
+      "last_close": 311.53,
+      "last_date": "2026-12-08",
       "stale_feed": false
     },
     "KLAC": {
-      "last_close": 140.18,
-      "last_date": "2026-12-07",
+      "last_close": 139.71,
+      "last_date": "2026-12-08",
       "stale_feed": false,
       "price_basis": {
         "factor": 10.0264,
@@ -347,98 +347,98 @@
       }
     },
     "KMI": {
-      "last_close": 33.03,
-      "last_date": "2026-12-07",
+      "last_close": 33.27,
+      "last_date": "2026-12-08",
       "stale_feed": false
     },
     "KO": {
-      "last_close": 96.34,
-      "last_date": "2026-12-07",
+      "last_close": 97.05,
+      "last_date": "2026-12-08",
       "stale_feed": false
     },
     "LIN": {
-      "last_close": 522.16,
-      "last_date": "2026-12-07",
+      "last_close": 517.4,
+      "last_date": "2026-12-08",
       "stale_feed": false
     },
     "LLY": {
-      "last_close": 1428.54,
-      "last_date": "2026-12-07",
+      "last_close": 1424.1,
+      "last_date": "2026-12-08",
       "stale_feed": false
     },
     "LMT": {
-      "last_close": 618.24,
-      "last_date": "2026-12-07",
+      "last_close": 623.01,
+      "last_date": "2026-12-08",
       "stale_feed": false
     },
     "LOW": {
-      "last_close": 233.35,
-      "last_date": "2026-12-07",
+      "last_close": 230.36,
+      "last_date": "2026-12-08",
       "stale_feed": false
     },
     "LRCX": {
-      "last_close": 190.42,
-      "last_date": "2026-12-07",
+      "last_close": 188.97,
+      "last_date": "2026-12-08",
       "stale_feed": false
     },
     "MA": {
-      "last_close": 674.55,
-      "last_date": "2026-12-07",
+      "last_close": 677.43,
+      "last_date": "2026-12-08",
       "stale_feed": false
     },
     "MCD": {
-      "last_close": 284.07,
-      "last_date": "2026-12-07",
+      "last_close": 283.35,
+      "last_date": "2026-12-08",
       "stale_feed": false
     },
     "MCK": {
-      "last_close": 1080.1,
-      "last_date": "2026-12-07",
+      "last_close": 1084.41,
+      "last_date": "2026-12-08",
       "stale_feed": false
     },
     "META": {
-      "last_close": 650.6,
-      "last_date": "2026-12-07",
+      "last_close": 660.62,
+      "last_date": "2026-12-08",
       "stale_feed": false
     },
     "MRK": {
-      "last_close": 143.05,
-      "last_date": "2026-12-07",
+      "last_close": 143.85,
+      "last_date": "2026-12-08",
       "stale_feed": false
     },
     "MRVL": {
-      "last_close": 146.71,
-      "last_date": "2026-12-07",
+      "last_close": 146.79,
+      "last_date": "2026-12-08",
       "stale_feed": false
     },
     "MS": {
-      "last_close": 167.29,
-      "last_date": "2026-12-07",
+      "last_close": 168.5,
+      "last_date": "2026-12-08",
       "stale_feed": false
     },
     "MSFT": {
-      "last_close": 458.57,
-      "last_date": "2026-12-07",
+      "last_close": 476.88,
+      "last_date": "2026-12-08",
       "stale_feed": false
     },
     "MU": {
-      "last_close": 678.12,
-      "last_date": "2026-12-07",
+      "last_close": 665.15,
+      "last_date": "2026-12-08",
       "stale_feed": false
     },
     "NEE": {
-      "last_close": 87.03,
-      "last_date": "2026-12-07",
+      "last_close": 85.39,
+      "last_date": "2026-12-08",
       "stale_feed": false
     },
     "NFLX": {
-      "last_close": 58.98,
-      "last_date": "2026-12-07",
+      "last_close": 59.46,
+      "last_date": "2026-12-08",
       "stale_feed": false
     },
     "NKE": {
-      "last_close": 34.19,
-      "last_date": "2026-12-07",
+      "last_close": 34.38,
+      "last_date": "2026-12-08",
       "stale_feed": false,
       "price_basis": {
         "factor": 1.0222,
@@ -448,38 +448,38 @@
       }
     },
     "NSC": {
-      "last_close": 334.78,
-      "last_date": "2026-12-07",
+      "last_close": 329.53,
+      "last_date": "2026-12-08",
       "stale_feed": false
     },
     "NVDA": {
-      "last_close": 130.87,
-      "last_date": "2026-12-07",
+      "last_close": 129.86,
+      "last_date": "2026-12-08",
       "stale_feed": false
     },
     "NVO": {
-      "last_close": 40.91,
-      "last_date": "2026-12-07",
+      "last_close": 40.74,
+      "last_date": "2026-12-08",
       "stale_feed": false
     },
     "NVS": {
-      "last_close": 157.03,
-      "last_date": "2026-12-07",
+      "last_close": 156.25,
+      "last_date": "2026-12-08",
       "stale_feed": false
     },
     "ORCL": {
-      "last_close": 94.8,
-      "last_date": "2026-12-07",
+      "last_close": 97.18,
+      "last_date": "2026-12-08",
       "stale_feed": false
     },
     "PANW": {
-      "last_close": 455.14,
-      "last_date": "2026-12-07",
+      "last_close": 471.11,
+      "last_date": "2026-12-08",
       "stale_feed": false
     },
     "PEP": {
-      "last_close": 137.65,
-      "last_date": "2026-12-07",
+      "last_close": 137.1,
+      "last_date": "2026-12-08",
       "stale_feed": false,
       "price_basis": {
         "factor": 1.0215,
@@ -489,8 +489,8 @@
       }
     },
     "PFE": {
-      "last_close": 28.92,
-      "last_date": "2026-12-07",
+      "last_close": 28.73,
+      "last_date": "2026-12-08",
       "stale_feed": false,
       "price_basis": {
         "factor": 1.0324,
@@ -500,88 +500,88 @@
       }
     },
     "PG": {
-      "last_close": 176.77,
-      "last_date": "2026-12-07",
+      "last_close": 177.08,
+      "last_date": "2026-12-08",
       "stale_feed": false
     },
     "PLD": {
-      "last_close": 127.59,
-      "last_date": "2026-12-07",
+      "last_close": 128.08,
+      "last_date": "2026-12-08",
       "stale_feed": false
     },
     "PLTR": {
-      "last_close": 177.56,
-      "last_date": "2026-12-07",
+      "last_close": 184.42,
+      "last_date": "2026-12-08",
       "stale_feed": false
     },
     "PM": {
-      "last_close": 188.94,
-      "last_date": "2026-12-07",
+      "last_close": 188.61,
+      "last_date": "2026-12-08",
       "stale_feed": false
     },
     "QCOM": {
-      "last_close": 155.93,
-      "last_date": "2026-12-07",
+      "last_close": 156.7,
+      "last_date": "2026-12-08",
       "stale_feed": false
     },
     "QGRPX": {
-      "last_close": 17.59,
-      "last_date": "2026-12-07",
+      "last_close": 17.7,
+      "last_date": "2026-12-08",
       "stale_feed": false
     },
     "QQQ": {
-      "last_close": 644.16,
-      "last_date": "2026-12-07",
+      "last_close": 649.73,
+      "last_date": "2026-12-08",
       "stale_feed": false
     },
     "RTX": {
-      "last_close": 203.16,
-      "last_date": "2026-12-07",
+      "last_close": 203.59,
+      "last_date": "2026-12-08",
       "stale_feed": false
     },
     "RY": {
-      "last_close": 188.07,
-      "last_date": "2026-12-07",
+      "last_close": 189.5,
+      "last_date": "2026-12-08",
       "stale_feed": false
     },
     "SAP": {
-      "last_close": 205.39,
-      "last_date": "2026-12-07",
+      "last_close": 209.07,
+      "last_date": "2026-12-08",
       "stale_feed": false
     },
     "SBUX": {
-      "last_close": 109.24,
-      "last_date": "2026-12-07",
+      "last_close": 108.55,
+      "last_date": "2026-12-08",
       "stale_feed": false
     },
     "SCHW": {
-      "last_close": 91.2,
-      "last_date": "2026-12-07",
+      "last_close": 94.17,
+      "last_date": "2026-12-08",
       "stale_feed": false
     },
     "SHEL": {
-      "last_close": 98.96,
-      "last_date": "2026-12-07",
+      "last_close": 99.52,
+      "last_date": "2026-12-08",
       "stale_feed": false
     },
     "SHOP": {
-      "last_close": 147.02,
-      "last_date": "2026-12-07",
+      "last_close": 150.85,
+      "last_date": "2026-12-08",
       "stale_feed": false
     },
     "SPY": {
-      "last_close": 721.14,
-      "last_date": "2026-12-07",
+      "last_close": 724.36,
+      "last_date": "2026-12-08",
       "stale_feed": false
     },
     "STM": {
-      "last_close": 40.83,
-      "last_date": "2026-12-07",
+      "last_close": 40.66,
+      "last_date": "2026-12-08",
       "stale_feed": false
     },
     "T": {
-      "last_close": 22.98,
-      "last_date": "2026-12-07",
+      "last_close": 22.89,
+      "last_date": "2026-12-08",
       "stale_feed": false,
       "price_basis": {
         "factor": 1.0248,
@@ -591,98 +591,98 @@
       }
     },
     "TD": {
-      "last_close": 111.69,
-      "last_date": "2026-12-07",
+      "last_close": 113.38,
+      "last_date": "2026-12-08",
       "stale_feed": false
     },
     "TGT": {
-      "last_close": 178.7,
-      "last_date": "2026-12-07",
+      "last_close": 173.68,
+      "last_date": "2026-12-08",
       "stale_feed": false
     },
     "TJX": {
-      "last_close": 137.27,
-      "last_date": "2026-12-07",
+      "last_close": 136.87,
+      "last_date": "2026-12-08",
       "stale_feed": false
     },
     "TM": {
-      "last_close": 216.81,
-      "last_date": "2026-12-07",
+      "last_close": 211.45,
+      "last_date": "2026-12-08",
       "stale_feed": false
     },
     "TMO": {
-      "last_close": 709.34,
-      "last_date": "2026-12-07",
+      "last_close": 714.15,
+      "last_date": "2026-12-08",
       "stale_feed": false
     },
     "TMUS": {
-      "last_close": 168.87,
-      "last_date": "2026-12-07",
+      "last_close": 165.34,
+      "last_date": "2026-12-08",
       "stale_feed": false
     },
     "TSLA": {
-      "last_close": 368.12,
-      "last_date": "2026-12-07",
+      "last_close": 364.7,
+      "last_date": "2026-12-08",
       "stale_feed": false
     },
     "TSM": {
-      "last_close": 340.8,
-      "last_date": "2026-12-07",
+      "last_close": 337.64,
+      "last_date": "2026-12-08",
       "stale_feed": false
     },
     "TSN": {
       "last_close": 64.0,
-      "last_date": "2026-12-07",
+      "last_date": "2026-12-08",
       "stale_feed": false
     },
     "TTE": {
-      "last_close": 88.32,
-      "last_date": "2026-12-07",
+      "last_close": 87.92,
+      "last_date": "2026-12-08",
       "stale_feed": false
     },
     "TXN": {
-      "last_close": 274.31,
-      "last_date": "2026-12-07",
+      "last_close": 276.17,
+      "last_date": "2026-12-08",
       "stale_feed": false
     },
     "UBER": {
-      "last_close": 63.86,
-      "last_date": "2026-12-07",
+      "last_close": 62.38,
+      "last_date": "2026-12-08",
       "stale_feed": false
     },
     "UNH": {
-      "last_close": 358.6,
-      "last_date": "2026-12-07",
+      "last_close": 361.58,
+      "last_date": "2026-12-08",
       "stale_feed": false
     },
     "UNP": {
-      "last_close": 299.25,
-      "last_date": "2026-12-07",
+      "last_close": 294.0,
+      "last_date": "2026-12-08",
       "stale_feed": false
     },
     "V": {
-      "last_close": 433.56,
-      "last_date": "2026-12-07",
+      "last_close": 437.47,
+      "last_date": "2026-12-08",
       "stale_feed": false
     },
     "VGT": {
-      "last_close": 103.03,
-      "last_date": "2026-12-07",
+      "last_close": 104.46,
+      "last_date": "2026-12-08",
       "stale_feed": false
     },
     "VOO": {
-      "last_close": 662.89,
-      "last_date": "2026-12-07",
+      "last_close": 665.88,
+      "last_date": "2026-12-08",
       "stale_feed": false
     },
     "VTI": {
-      "last_close": 356.1,
-      "last_date": "2026-12-07",
+      "last_close": 357.76,
+      "last_date": "2026-12-08",
       "stale_feed": false
     },
     "VZ": {
-      "last_close": 48.72,
-      "last_date": "2026-12-07",
+      "last_close": 49.03,
+      "last_date": "2026-12-08",
       "stale_feed": false,
       "price_basis": {
         "factor": 1.0328,
@@ -692,42 +692,132 @@
       }
     },
     "WELL": {
-      "last_close": 254.49,
-      "last_date": "2026-12-07",
+      "last_close": 254.4,
+      "last_date": "2026-12-08",
       "stale_feed": false
     },
     "WFC": {
-      "last_close": 79.85,
-      "last_date": "2026-12-07",
+      "last_close": 79.4,
+      "last_date": "2026-12-08",
       "stale_feed": false
     },
     "WMB": {
-      "last_close": 72.59,
-      "last_date": "2026-12-07",
+      "last_close": 73.53,
+      "last_date": "2026-12-08",
       "stale_feed": false
     },
     "WMT": {
-      "last_close": 125.72,
-      "last_date": "2026-12-07",
+      "last_close": 126.31,
+      "last_date": "2026-12-08",
       "stale_feed": false
     },
     "XLE": {
-      "last_close": 62.49,
-      "last_date": "2026-12-07",
+      "last_close": 62.66,
+      "last_date": "2026-12-08",
       "stale_feed": false
     },
     "XLF": {
-      "last_close": 56.25,
-      "last_date": "2026-12-07",
+      "last_close": 56.37,
+      "last_date": "2026-12-08",
       "stale_feed": false
     },
     "XOM": {
-      "last_close": 162.15,
-      "last_date": "2026-12-07",
+      "last_close": 162.74,
+      "last_date": "2026-12-08",
       "stale_feed": false
     }
   },
   "signals": [
+    {
+      "ticker": "BIL",
+      "ticker_name": "SPDR Bloomberg 1-3 Month T-Bill",
+      "display": "SPDR Bloomberg 1-3 Month T-Bill (BIL)",
+      "date": "2026-12-08",
+      "close": 91.46,
+      "signal": "REDUCE",
+      "signal_label": "Reduce Exposure",
+      "signal_color": "#F9A825",
+      "confidence": "Moderate",
+      "methods_flagged": 2,
+      "consensus_score": 0.591,
+      "description": "SPDR Bloomberg 1-3 Month T-Bill (BIL) is near its 20-day trend ($91.49). Both frequency analysis and pattern matching detect a structural change: the stock's recent behavior has no precedent in its own history. Reduce position size until the new regime clarifies. Avoid new entries.",
+      "run_date": "2026-12-09",
+      "is_new": true,
+      "first_detected": "2026-12-09",
+      "detected_at": "2026-12-09",
+      "provenance": "live",
+      "details": {
+        "fourier_score": 1.0,
+        "mp_score": 1.0,
+        "ensemble_score": 0.3822,
+        "ewma_score": 0.1055,
+        "trajectory": "reverting",
+        "deviation_pct": -0.03,
+        "dev_z": -0.42,
+        "ewma_value": 91.49,
+        "close": 91.46
+      }
+    },
+    {
+      "ticker": "TM",
+      "ticker_name": "Toyota Motor (ADR)",
+      "display": "Toyota Motor (ADR) (TM)",
+      "date": "2026-12-08",
+      "close": 211.45,
+      "signal": "REDUCE",
+      "signal_label": "Reduce Exposure",
+      "signal_color": "#F9A825",
+      "confidence": "Moderate",
+      "methods_flagged": 2,
+      "consensus_score": 0.4212,
+      "description": "Toyota Motor (ADR) (TM) is near its 20-day trend ($211.41). Both frequency analysis and pattern matching detect a structural change: the stock's recent behavior has no precedent in its own history. Reduce position size until the new regime clarifies. Avoid new entries.",
+      "run_date": "2026-12-09",
+      "is_new": true,
+      "first_detected": "2026-12-09",
+      "detected_at": "2026-12-09",
+      "provenance": "live",
+      "details": {
+        "fourier_score": 1.0,
+        "mp_score": 0.6828,
+        "ensemble_score": 0.167,
+        "ewma_score": 0.0017,
+        "trajectory": "stable",
+        "deviation_pct": 0.02,
+        "dev_z": 0.01,
+        "ewma_value": 211.41,
+        "close": 211.45
+      }
+    },
+    {
+      "ticker": "IBM",
+      "ticker_name": "IBM",
+      "display": "IBM (IBM)",
+      "date": "2026-12-08",
+      "close": 286.19,
+      "signal": "LONG",
+      "signal_label": "Long",
+      "signal_color": "#00897B",
+      "confidence": "Moderate",
+      "methods_flagged": 2,
+      "consensus_score": 0.4021,
+      "description": "IBM (IBM) is trading 13.2% above its 20-day trend ($252.80) \u2014 a 3.1-sigma stretch for this ticker. Upward momentum: the stretch is still widening, with 2 of 4 methods confirming the move is abnormal for this ticker. Consider a momentum long with a trailing stop below the trend line.",
+      "run_date": "2026-12-09",
+      "is_new": true,
+      "first_detected": "2026-12-09",
+      "detected_at": "2026-12-09",
+      "provenance": "live",
+      "details": {
+        "fourier_score": 0.0641,
+        "mp_score": 0.0,
+        "ensemble_score": 0.6464,
+        "ewma_score": 0.7816,
+        "trajectory": "extending",
+        "deviation_pct": 13.21,
+        "dev_z": 3.13,
+        "ewma_value": 252.8,
+        "close": 286.19
+      }
+    },
     {
       "ticker": "BIL",
       "ticker_name": "SPDR Bloomberg 1-3 Month T-Bill",
@@ -742,7 +832,7 @@
       "consensus_score": 0.5789,
       "description": "SPDR Bloomberg 1-3 Month T-Bill (BIL) is near its 20-day trend ($91.49). Both frequency analysis and pattern matching detect a structural change: the stock's recent behavior has no precedent in its own history. Reduce position size until the new regime clarifies. Avoid new entries.",
       "run_date": "2026-12-08",
-      "is_new": true,
+      "is_new": false,
       "first_detected": "2026-12-08",
       "detected_at": "2026-12-08",
       "provenance": "live",
@@ -6625,93 +6715,6 @@
         "deviation_pct": -8.94,
         "dev_z": -2.56,
         "ewma_value": 115.19
-      }
-    },
-    {
-      "ticker": "T",
-      "ticker_name": "AT&T",
-      "display": "AT&T (T)",
-      "date": "2026-06-30",
-      "close": 20.7,
-      "signal": "BUY",
-      "signal_label": "Buy",
-      "signal_color": "#00C853",
-      "confidence": "Moderate",
-      "methods_flagged": 2,
-      "consensus_score": 0.5499,
-      "description": "AT&T (T) is trading 9.1% below its 20-day trend ($22.78) \u2014 a 4.5-sigma stretch for this ticker. A capitulation-grade washout: the stretch is at breakout extremes. Extreme downside stretches of this size historically rebound toward trend. 2 of 4 methods agree. Consider a mean-reversion long targeting the $22.78 trend line.",
-      "run_date": "2026-06-30",
-      "is_new": false,
-      "first_detected": "2026-06-30",
-      "detected_at": "2026-06-30",
-      "provenance": "live",
-      "details": {
-        "fourier_score": 0.076,
-        "mp_score": 0.2052,
-        "ensemble_score": 0.7781,
-        "ewma_score": 1.0,
-        "trajectory": "breakout",
-        "deviation_pct": -9.13,
-        "dev_z": -4.48,
-        "ewma_value": 22.78
-      }
-    },
-    {
-      "ticker": "KLAC",
-      "ticker_name": "KLA Corporation",
-      "display": "KLA Corporation (KLAC)",
-      "date": "2026-06-30",
-      "close": 301.71,
-      "signal": "SELL",
-      "signal_label": "Sell",
-      "signal_color": "#D50000",
-      "confidence": "Moderate",
-      "methods_flagged": 2,
-      "consensus_score": 0.4426,
-      "description": "KLA Corporation (KLAC) is trading 24.0% above its 20-day trend ($243.30) \u2014 a 4.1-sigma stretch for this ticker. A blowoff-grade extreme: the stretch is at breakout extremes. Stretches this far above trend historically stall or revert. 2 of 4 methods agree. Consider taking profits or tightening stops; trend value near $243.30.",
-      "run_date": "2026-06-30",
-      "is_new": false,
-      "first_detected": "2026-06-30",
-      "detected_at": "2026-06-30",
-      "provenance": "live",
-      "details": {
-        "fourier_score": 0.0,
-        "mp_score": 0.0,
-        "ensemble_score": 0.642,
-        "ewma_score": 1.0,
-        "trajectory": "breakout",
-        "deviation_pct": 24.01,
-        "dev_z": 4.11,
-        "ewma_value": 243.3
-      }
-    },
-    {
-      "ticker": "VZ",
-      "ticker_name": "Verizon",
-      "display": "Verizon (VZ)",
-      "date": "2026-06-30",
-      "close": 42.34,
-      "signal": "BUY",
-      "signal_label": "Buy",
-      "signal_color": "#00C853",
-      "confidence": "Moderate",
-      "methods_flagged": 2,
-      "consensus_score": 0.4393,
-      "description": "Verizon (VZ) is trading 7.7% below its 20-day trend ($45.89) \u2014 a 3.8-sigma stretch for this ticker. A capitulation-grade washout: the stretch is at breakout extremes. Extreme downside stretches of this size historically rebound toward trend. 2 of 4 methods agree. Consider a mean-reversion long targeting the $45.89 trend line.",
-      "run_date": "2026-06-30",
-      "is_new": false,
-      "first_detected": "2026-06-30",
-      "detected_at": "2026-06-30",
-      "provenance": "live",
-      "details": {
-        "fourier_score": 0.0,
-        "mp_score": 0.0363,
-        "ensemble_score": 0.6508,
-        "ewma_score": 0.9397,
-        "trajectory": "breakout",
-        "deviation_pct": -7.73,
-        "dev_z": -3.76,
-        "ewma_value": 45.89
       }
     }
   ]
