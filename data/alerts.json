@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-15T15:54:33.944823Z",
+  "generated_at": "2026-12-16T09:47:00.522332Z",
   "run": {
-    "run_date": "2026-12-15",
-    "new_bars_scored": 130,
-    "latest_bar_date": "2026-12-14",
+    "run_date": "2026-12-16",
+    "new_bars_scored": 1,
+    "latest_bar_date": "2026-12-15",
     "tickers_scored": 130,
-    "new_signals": 1
+    "new_signals": 0
   },
   "total_signals": 200,
-  "new_signals": 1,
+  "new_signals": 0,
   "ticker_status": {
     "AAPL": {
       "last_close": 332.67,
@@ -143,7 +143,7 @@
       "price_basis": {
         "factor": 1.0218,
         "n_bars_affected": 4,
-        "n_bars_checked": 4,
+        "n_bars_checked": 5,
         "last_affected_date": "2026-06-01"
       }
     },
@@ -560,8 +560,8 @@
       "stale_feed": false
     },
     "SHEL": {
-      "last_close": 92.28,
-      "last_date": "2026-12-14",
+      "last_close": 89.88,
+      "last_date": "2026-12-15",
       "stale_feed": false
     },
     "SHOP": {
@@ -748,7 +748,7 @@
       "consensus_score": 0.5995,
       "description": "Bristol-Myers Squibb (BMY) is trading 10.4% below its 20-day trend ($61.24) \u2014 a 3.9-sigma stretch for this ticker. A capitulation-grade washout: the stretch is at breakout extremes. Extreme downside stretches of this size historically rebound toward trend. 2 of 4 methods agree. Consider a mean-reversion long targeting the $61.24 trend line.",
       "run_date": "2026-12-15",
-      "is_new": true,
+      "is_new": false,
       "first_detected": "2026-12-15",
       "detected_at": "2026-12-15",
       "provenance": "live",
