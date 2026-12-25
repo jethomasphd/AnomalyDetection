@@ -1,0 +1,145 @@
+{
+  "run_date": "2026-12-25",
+  "started_at": "2026-12-25T01:59:13.061288Z",
+  "finished_at": "2026-12-25T02:06:18.327009Z",
+  "duration_seconds": 425.3,
+  "tickers_analyzed": 130,
+  "total_observations": 69810,
+  "anomalies_detected": 795,
+  "new_bars_scored": 130,
+  "new_signals": 0,
+  "actionable_signals": 180,
+  "total_signals_view": 200,
+  "ledger_signal_rows": 809,
+  "ledger_anomaly_rows": 2454,
+  "backtest_total_gain": 44649.53,
+  "backtest_n_trades": 99,
+  "sensitivity": "medium",
+  "start_date": "2024-11-01",
+  "model_version": "2.0.0",
+  "fetch": {
+    "requested": 130,
+    "fetched": 130,
+    "failed": [],
+    "coverage_pct": 100.0
+  },
+  "validation_failures": [],
+  "latest_bar_date": "2026-12-23",
+  "stale_feeds": {},
+  "price_basis_breaks": {
+    "VZ": {
+      "factor": 1.0328,
+      "n_bars_affected": 8,
+      "n_bars_checked": 10,
+      "last_affected_date": "2026-06-30"
+    },
+    "QGRPX": {
+      "factor": 1.2394,
+      "n_bars_affected": 7,
+      "n_bars_checked": 8,
+      "last_affected_date": "2026-11-20"
+    },
+    "RY": {
+      "factor": 1.0272,
+      "n_bars_affected": 2,
+      "n_bars_checked": 6,
+      "last_affected_date": "2025-08-27"
+    },
+    "BIL": {
+      "factor": 1.0222,
+      "n_bars_affected": 20,
+      "n_bars_checked": 35,
+      "last_affected_date": "2026-05-01"
+    },
+    "BNUEX": {
+      "factor": 1.1342,
+      "n_bars_affected": 7,
+      "n_bars_checked": 8,
+      "last_affected_date": "2026-11-23"
+    },
+    "NKE": {
+      "factor": 1.0222,
+      "n_bars_affected": 4,
+      "n_bars_checked": 5,
+      "last_affected_date": "2026-04-01"
+    },
+    "PLD": {
+      "factor": 1.0239,
+      "n_bars_affected": 3,
+      "n_bars_checked": 4,
+      "last_affected_date": "2025-10-15"
+    },
+    "DVRUX": {
+      "factor": 1.2196,
+      "n_bars_affected": 4,
+      "n_bars_checked": 5,
+      "last_affected_date": "2026-11-20"
+    },
+    "HON": {
+      "factor": 0.9594,
+      "n_bars_affected": 5,
+      "n_bars_checked": 5,
+      "last_affected_date": "2025-10-23"
+    },
+    "KLAC": {
+      "factor": 10.0264,
+      "n_bars_affected": 2,
+      "n_bars_checked": 6,
+      "last_affected_date": "2026-01-15"
+    },
+    "PFE": {
+      "factor": 1.0324,
+      "n_bars_affected": 6,
+      "n_bars_checked": 9,
+      "last_affected_date": "2026-06-24"
+    },
+    "BMY": {
+      "factor": 1.0218,
+      "n_bars_affected": 4,
+      "n_bars_checked": 5,
+      "last_affected_date": "2026-06-01"
+    },
+    "APH": {
+      "factor": 2.0099,
+      "n_bars_affected": 6,
+      "n_bars_checked": 9,
+      "last_affected_date": "2026-09-02"
+    },
+    "PEP": {
+      "factor": 1.0215,
+      "n_bars_affected": 4,
+      "n_bars_checked": 7,
+      "last_affected_date": "2026-06-01"
+    },
+    "CRWD": {
+      "factor": 4.0,
+      "n_bars_affected": 6,
+      "n_bars_checked": 6,
+      "last_affected_date": "2026-06-01"
+    },
+    "T": {
+      "factor": 1.0248,
+      "n_bars_affected": 6,
+      "n_bars_checked": 11,
+      "last_affected_date": "2026-06-30"
+    },
+    "WMB": {
+      "factor": 1.0222,
+      "n_bars_affected": 2,
+      "n_bars_checked": 4,
+      "last_affected_date": "2025-10-24"
+    },
+    "TD": {
+      "factor": 1.022,
+      "n_bars_affected": 1,
+      "n_bars_checked": 3,
+      "last_affected_date": "2025-12-05"
+    },
+    "COST": {
+      "factor": 1.0312,
+      "n_bars_affected": 5,
+      "n_bars_checked": 5,
+      "last_affected_date": "2026-11-05"
+    }
+  }
+}
